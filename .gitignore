@@ -1,0 +1,31 @@
+# Virtual environment
+venv/
+
+# Trained models
+model/pneumonia_model.pth
+model/ml_models/
+model/training_curves.png
+model/confusion_matrix.png
+model/roc_curve.png
+
+# Blockchain local data
+model/pending_records.json
+model/tx_log.json
+model/contract_address.txt
+model/contract_abi.json
+
+# Dataset
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
